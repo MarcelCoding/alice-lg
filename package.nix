@@ -2,6 +2,8 @@
 , buildGoModule
 , stdenv
 , pnpm
+, fetchPnpmDeps
+, pnpmConfigHook
 , gitUpdater
 , nodejs
 , nixosTests
@@ -19,13 +21,13 @@ buildGoModule rec {
     src = "${src}/ui";
     inherit version;
 
-    pnpmDeps = pnpm.fetchDeps {
+    pnpmDeps = fetchPnpmDeps {
       inherit (finalAttrs) pname version src;
-      fetcherVersion = 4;
-      hash = "sha256-VV6r2JX4M668hFbUAx1BE9+GtiNgQYv4VfPqoXLlKLs=";
+      fetcherVersion = 5;
+      hash = "sha256-w8Xnp+aN2IZhGTClbcWGIurV3ZeByUF2dCpHUu0qYgc=";
     };
 
-    nativeBuildInputs = [ nodejs pnpm.configHook ];
+    nativeBuildInputs = [ nodejs pnpm pnpmConfigHook ];
 
     buildPhase = ''
       pnpm run build

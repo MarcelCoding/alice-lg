@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "github:NuschtOS/nuschtpkgs/backports-26.05";
+    nixpkgs.url = "git+https://elbforge.org/m4rc3l/nuschtpkgs.git?ref=backports-26.11&shallow=1";
     flake-utils.url = "github:numtide/flake-utils";
   };
 

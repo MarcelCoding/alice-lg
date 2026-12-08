@@ -20,18 +20,19 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1780952811,
-        "narHash": "sha256-52OTOs8ziDOB1biVp+6xNL+bkcMos9ifVpg2++OG5tI=",
-        "owner": "NuschtOS",
-        "repo": "nuschtpkgs",
-        "rev": "cdfe5c4a3250082934fece7d2d77f6feaa61df29",
-        "type": "github"
+        "lastModified": 1796692245,
+        "narHash": "sha256-BHCLRXbgsQb9TsqVZBlis2TFzTIEn/Cewd3vW4b/6jo=",
+        "ref": "backports-26.11",
+        "rev": "20a6f1902c3b910b8b3c98fc11406e17a53f3763",
+        "shallow": true,
+        "type": "git",
+        "url": "https://elbforge.org/m4rc3l/nuschtpkgs.git"
       },
       "original": {
-        "owner": "NuschtOS",
-        "ref": "backports-26.05",
-        "repo": "nuschtpkgs",
-        "type": "github"
+        "ref": "backports-26.11",
+        "shallow": true,
+        "type": "git",
+        "url": "https://elbforge.org/m4rc3l/nuschtpkgs.git"
       }
     },
     "root": {
